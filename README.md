@@ -1,3 +1,5 @@
+> ⚠️ **Archived / not maintained.** This is an old project kept for reference only. Its dependencies are outdated and have known security issues; do not use it in production.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
